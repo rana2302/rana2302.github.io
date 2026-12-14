@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="en-GB" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aryan Rana — Senior AI Engineer</title>
+<meta name="description" content="Aryan Rana, Senior AI Engineer in London. I take LLM products from prototype to production: agents, graph retrieval and MCP. Building Una at ExpectAI.">
+<meta name="author" content="Aryan Rana">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0c0b">
+<!-- Open Graph. og:url and og:image need an absolute address, so add them once the site has a home. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aryan Rana">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Aryan Rana — Senior AI Engineer">
+<meta property="og:description" content="I take LLM products from prototype to production. Currently building Una at ExpectAI: agentic workflows, knowledge-graph retrieval and an MCP server for ChatGPT and Claude.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Aryan Rana — Senior AI Engineer">
+<meta name="twitter:description" content="I take LLM products from prototype to production. Currently building Una at ExpectAI.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0c0b'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23ff6b3d'%3EAR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+<script>
+/* Runs before first paint: picks the theme and marks that scripting works, so nothing flashes. */
+(function(){var d=document.documentElement,t=null;d.classList.add('js');try{t=localStorage.getItem('ar-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}d.setAttribute('data-theme',t);setTimeout(function(){if(!window.__arReady)d.classList.add('no-anim')},3000)})();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Aryan Rana","jobTitle":"Senior AI Engineer","email":"aryanrana@hotmail.co.uk","address":{"@type":"PostalAddress","addressLocality":"London","addressCountry":"GB"},"worksFor":{"@type":"Organization","name":"ExpectAI"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Imperial College London"},"sameAs":["https://www.linkedin.com/in/aryan-rana1/","https://github.com/rana2302"]}
+</script>
+<style>
+/* ---------- Fallback faces, sized to sit close to the web fonts so text does not jump when they load ---------- */
+@font-face{font-family:"AR Serif Fallback";src:local("Georgia"),local("Times New Roman");size-adjust:76%;ascent-override:108%;descent-override:30%;line-gap-override:0%}
+@font-face{font-family:"AR Sans Fallback";src:local("Helvetica Neue"),local("Arial");size-adjust:100%;ascent-override:95%;descent-override:24%;line-gap-override:0%}
+
+/* ---------- Tokens ---------- */
+:root{
+  --bg:#0b0c0b;--surface:#121412;--surface-2:#191c19;--line:#2b2f2a;--line-strong:#454a43;
+  --text:#ecebe4;--muted:#a8ab9f;--accent:#ff6b3d;--accent-ink:#0b0c0b;--accent-soft:rgba(255,107,61,.12);
+  --dot:rgba(236,235,228,.09);--shadow:0 24px 60px -30px rgba(0,0,0,.8);
+  --serif:"Instrument Serif","AR Serif Fallback",Georgia,serif;
+  --sans:"Geist","AR Sans Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Geist Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --ease-out:cubic-bezier(.16,1,.3,1); /* beUI EASE_OUT */
+  --pad:clamp(20px,5vw,48px);
+  color-scheme:dark;
+}
+:root[data-theme="light"]{
+  --bg:#f5f3ec;--surface:#fbfaf6;--surface-2:#ece9df;--line:#d8d4c6;--line-strong:#a9a596;
+  --text:#161714;--muted:#575a51;--accent:#b0360e;--accent-ink:#fbfaf6;--accent-soft:rgba(176,54,14,.09);
+  --dot:rgba(22,23,20,.11);--shadow:0 24px 50px -32px rgba(40,34,20,.45);
+  color-scheme:light;
+}
+
+/* ---------- Base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+svg{display:block}
+main:focus{outline:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+::selection{background:var(--accent);color:var(--accent-ink)}
+.wrap{width:100%;max-width:1208px;margin-inline:auto;padding-inline:var(--pad)}
+.vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--accent);color:var(--accent-ink);padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+.mono{font-family:var(--mono);font-size:.8125rem;letter-spacing:.02em}
+.label{font:500 .8125rem/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.label b{color:var(--accent);font-weight:500}
+em{font-style:italic}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:48px;padding:0 20px;border-radius:10px;border:1px solid var(--line-strong);background:transparent;color:var(--text);font:500 .9375rem/1 var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .12s var(--ease-out),background-color .2s,border-color .2s,color .2s}
+.btn:hover{border-color:var(--text)}
+.btn:active{transform:scale(.97)} /* beUI motion guide: press feedback */
+.btn-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+.btn-primary:hover{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 88%,var(--text))}
+.btn .arr{display:inline-block;transition:transform .25s var(--ease-out)}
+.btn:hover .arr{transform:translateX(3px)}
+.btn-sm{min-height:44px;padding:0 14px;font-size:.875rem}
+.icon-btn{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer;transition:transform .12s var(--ease-out),border-color .2s}
+.icon-btn:hover{border-color:var(--line-strong)}
+.icon-btn:active{transform:scale(.94)}
+.tlink{color:var(--text);text-decoration:underline;text-decoration-color:var(--muted);text-underline-offset:4px;text-decoration-thickness:1px;transition:text-decoration-color .2s}
+.tlink:hover{text-decoration-color:var(--accent)}
+
+/* ---------- Scroll progress (adapted from beUI Scroll Progress) ---------- */
+.progress{position:fixed;inset:0 0 auto 0;height:2px;z-index:60;background:var(--accent);transform:scaleX(0);transform-origin:left;pointer-events:none}
+
+/* ---------- Header ---------- */
+.header{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:baseline;gap:12px;text-decoration:none;margin-right:auto;min-height:44px;align-items:center}
+.brand strong{font:400 1.5rem/1 var(--serif);letter-spacing:-.01em}
+.brand span{font:400 .75rem/1 var(--mono);color:var(--muted);letter-spacing:.04em}
+.nav{display:flex;gap:4px}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;color:var(--muted);text-decoration:none;font-size:.9375rem;transition:color .2s,background-color .2s}
+.nav a:hover{color:var(--text);background:var(--surface-2)}
+.header-actions{display:flex;align-items:center;gap:8px}
+.menu-btn{display:none}
+.theme-btn svg{grid-area:1/1;transition:opacity .2s var(--ease-out),transform .3s var(--ease-out)}
+.theme-btn .i-moon{opacity:0;transform:rotate(-40deg) scale(.6)}
+:root[data-theme="light"] .theme-btn .i-sun{opacity:0;transform:rotate(40deg) scale(.6)}
+:root[data-theme="light"] .theme-btn .i-moon{opacity:1;transform:none}
+.mobile-nav{position:absolute;left:var(--pad);right:var(--pad);top:72px;background:var(--surface);border:1px solid var(--line-strong);border-radius:14px;padding:8px;box-shadow:var(--shadow);display:grid;opacity:0;transform:translateY(-6px);transition:opacity .18s var(--ease-out),transform .18s var(--ease-out)}
+.mobile-nav[hidden]{display:none}
+.mobile-nav.is-open{opacity:1;transform:none}
+.mobile-nav a{display:flex;align-items:center;min-height:48px;padding:0 14px;border-radius:8px;text-decoration:none;font-weight:500}
+.mobile-nav a:hover{background:var(--surface-2)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;padding-block:clamp(40px,7vh,84px) clamp(56px,8vh,96px);border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--dot) 1px,transparent 1.2px);background-size:22px 22px;-webkit-mask-image:radial-gradient(70% 80% at 78% 30%,#000,transparent 75%);mask-image:radial-gradient(70% 80% at 78% 30%,#000,transparent 75%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(32px,5vw,72px);align-items:start}
+@media (min-width:1001px){.run{margin-top:58px}}
+.eyebrow{display:flex;flex-wrap:wrap;gap:.2em .8em;font:500 .8125rem/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.eyebrow strong{color:var(--text);font-weight:500}
+.eyebrow i{font-style:normal;color:var(--accent)}
+h1{font:400 clamp(2.75rem,6vw,5rem)/1 var(--serif);letter-spacing:-.018em;margin-top:20px}
+h1 em{color:var(--accent)}
+h1 .w{display:inline-block;white-space:pre}
+.lede{margin-top:24px;max-width:58ch;font-size:clamp(1.0625rem,1.3vw,1.1875rem);color:var(--muted);text-wrap:pretty}
+.lede strong{color:var(--text);font-weight:500}
+.proof{margin-top:28px;padding:18px 0;border-block:1px solid var(--line);max-width:620px;font:400 clamp(1.25rem,1.8vw,1.5rem)/1.3 var(--serif)}
+.proof strong{font-weight:400;color:var(--accent)}
+.trail{margin-top:8px;color:var(--muted);line-height:1.7}
+.trail b{color:var(--text);font-weight:500}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-links{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:12px;font-size:.9375rem}
+.hero-links a{display:inline-flex;align-items:center;min-height:44px}
+
+/* ---------- Hero signature: the run panel (tabs + activity rows adapted from beUI Tabs and Agent Activity) ---------- */
+.run{position:relative;background:var(--surface);border:1px solid var(--line-strong);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.run::before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:var(--accent)}
+.run-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px 14px}
+.run-title{font:500 .75rem/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.run-title b{color:var(--text);font-weight:500}
+.tabs{position:relative;display:grid;grid-template-columns:repeat(4,1fr);margin:0 12px;padding:4px;background:var(--surface-2);border-radius:12px}
+.tab-ind{position:absolute;top:4px;bottom:4px;left:4px;width:calc((100% - 8px)/4);border-radius:9px;background:var(--bg);border:1px solid var(--line-strong);pointer-events:none}
+.tab{position:relative;z-index:1;min-height:44px;padding:0 4px;border:0;border-radius:9px;background:transparent;color:var(--muted);font:500 .8125rem/1 var(--sans);cursor:pointer;transition:color .2s}
+.tab[aria-selected="true"]{color:var(--text)}
+.tab:hover{color:var(--text)}
+.tab::after{content:"";position:absolute;left:32%;right:32%;bottom:5px;height:2px;border-radius:2px;background:var(--accent);opacity:0;transition:opacity .15s}
+.tab[aria-selected="true"]::after{opacity:1;transition-delay:.14s}
+.panels{position:relative;padding:18px 20px 20px;min-height:322px}
+.panel[hidden]{display:none}
+.panel-stack{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.chip{display:inline-flex;align-items:center;height:26px;padding:0 9px;border-radius:6px;border:1px solid var(--line);font:400 .75rem/1 var(--mono);color:var(--muted);letter-spacing:.02em}
+.trace{display:grid;gap:2px}
+.trace li{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;padding:7px 0;font-size:.9375rem;line-height:1.45}
+.mark{position:relative;width:22px;height:22px;display:grid;place-items:center;margin-top:1px}
+.mark .dot{grid-area:1/1;width:8px;height:8px;border-radius:50%;background:var(--muted);opacity:0}
+.mark svg{grid-area:1/1;color:var(--accent);transition:opacity .2s var(--ease-out),transform .3s var(--ease-out)}
+.trace-out{margin-top:12px;padding-top:14px;border-top:1px dashed var(--line-strong);font-size:.9375rem;line-height:1.5}
+.trace-out .mono{display:block;margin-bottom:4px;color:var(--accent);letter-spacing:.1em;text-transform:uppercase;font-size:.6875rem}
+/* Scripted states. Without scripting every row is simply visible and ticked. */
+.js .trace li,.js .trace-out{opacity:0}
+.js .trace li.is-shown,.js .trace-out.is-shown{opacity:1}
+.js .trace li .mark svg{opacity:0;transform:scale(.6)}
+.js .trace li.is-working .dot{animation:pulse 1s ease-in-out infinite}
+.js .trace li.is-done .mark svg{opacity:1;transform:none}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+html:not(.js) .tabs,html:not(.js) .menu-btn,html:not(.js) .theme-btn{display:none}
+html:not(.js) .mobile-nav[hidden],.no-anim .mobile-nav[hidden]{display:grid;position:static;opacity:1;transform:none;box-shadow:none}
+html:not(.js) .panel[hidden]{display:block;margin-top:26px}
+html:not(.js) .panels{min-height:0}
+
+/* ---------- Sections ---------- */
+.section{padding-block:clamp(56px,8vh,96px);border-bottom:1px solid var(--line)}
+.section-head{max-width:880px;margin-bottom:clamp(36px,6vh,64px)}
+h2{font:400 clamp(2rem,3.8vw,3rem)/1.06 var(--serif);letter-spacing:-.015em;margin-top:16px;text-wrap:balance}
+h2 em{color:var(--accent)}
+.section-head p.sub{margin-top:18px;color:var(--muted);max-width:66ch}
+.section-head p.sub strong{color:var(--text);font-weight:500}
+
+/* ---------- Case study ---------- */
+.cs-row{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px clamp(24px,4vw,56px);padding-block:clamp(28px,5vh,48px);border-top:1px solid var(--line)}
+.cs-row>.label{padding-top:6px}
+@media (min-width:1001px){.cs-row:not(.cs-wide)>.label,.edu{position:sticky;top:92px;align-self:start}}
+h3,h4{font:600 1.125rem/1.35 var(--sans);letter-spacing:-.005em}
+.cs-problem div p{font:400 clamp(1.375rem,2.3vw,1.875rem)/1.28 var(--serif);max-width:min(100%,44ch);letter-spacing:-.005em}
+.cs-problem div p+p{margin-top:.7em;color:var(--muted)}
+.cs-wide{grid-template-columns:1fr;gap:20px}
+.built{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 22px 20px}
+.card .n{font:500 .75rem/1 var(--mono);color:var(--accent);letter-spacing:.08em}
+.card h4{margin-top:12px}
+.card h4:first-child{margin-top:0}
+.card p{margin-top:8px;font-size:.96875rem;line-height:1.55;color:var(--muted)}
+.card p strong{color:var(--text);font-weight:500}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.card-wide{grid-column:1/-1;display:grid;grid-template-columns:200px 1fr;gap:8px 28px;align-items:start}
+.card-wide h4{margin-top:10px}
+.card-wide p{margin-top:0}
+
+.diagram{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:clamp(14px,2.4vw,28px)}
+.diagram svg{width:100%;height:auto}
+.diagram .narrow{display:none;max-width:420px;margin-inline:auto}
+.diagram figcaption{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:.875rem;line-height:1.5;color:var(--muted)}
+.diagram figcaption .key{display:inline-block;width:18px;height:10px;border:1.5px solid var(--accent);border-radius:3px;vertical-align:-1px;margin-right:6px}
+.d-box{fill:var(--bg);stroke:var(--line-strong);stroke-width:1}
+.d-mine{fill:var(--bg);stroke:var(--accent);stroke-width:1.5}
+.d-group{fill:var(--surface-2);stroke:var(--line);stroke-width:1;stroke-dasharray:4 4}
+.d-t{fill:var(--text);font:500 14px var(--sans)}
+.d-tb{fill:var(--text);font:600 15px var(--sans)}
+.d-s{fill:var(--muted);font:400 13px var(--mono)}
+.d-a{fill:var(--accent);font:500 13px var(--mono)}
+.d-l{fill:var(--muted);font:500 12px var(--mono);letter-spacing:.1em}
+.d-line{fill:none;stroke:var(--muted);stroke-width:1.25}
+.d-arrow{fill:var(--muted)}
+.js .diagram .d-step{opacity:0;transition:opacity .5s var(--ease-out);transition-delay:calc(var(--i,0)*80ms)}
+.js .diagram.is-in .d-step{opacity:1}
+
+.next{display:grid;gap:0;counter-reset:n}
+.next li{counter-increment:n;display:grid;grid-template-columns:36px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
+.next li:first-child{border-top:0;padding-top:0}
+.next li::before{content:counter(n,decimal-leading-zero);font:500 .75rem/1.9 var(--mono);color:var(--accent);letter-spacing:.08em}
+.next strong{font-weight:600}
+.next span{display:block;color:var(--muted);font-size:.96875rem}
+
+/* ---------- Earlier work (hover tilt adapted from beUI Tilt Card) ---------- */
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.tilt{position:relative;height:100%;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px 26px 24px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .25s}
+.tilt:hover{border-color:var(--line-strong)}
+.work-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font:400 .78125rem/1.5 var(--mono);color:var(--muted);letter-spacing:.02em}
+.work h3{font:400 1.875rem/1.1 var(--serif);margin-top:14px;letter-spacing:-.01em}
+.work .role{margin-top:4px;font-size:.9375rem;color:var(--muted)}
+.work .impact{margin-top:16px;font-size:1rem;line-height:1.55}
+.work .also{margin-top:10px;font-size:.9375rem;line-height:1.55;color:var(--muted)}
+.work .tags{margin-top:auto;padding-top:20px}
+.work .tlink{font-size:.9375rem}
+
+/* ---------- Skills and education ---------- */
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.skills{border-top:1px solid var(--line)}
+.skills div{display:grid;grid-template-columns:150px 1fr;gap:6px 24px;padding:16px 0;border-bottom:1px solid var(--line)}
+.skills dt{font:500 .8125rem/1.8 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.skills dd{font-size:.96875rem;line-height:1.6;max-width:60ch}
+.edu{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px}
+.edu h3{font:400 1.75rem/1.12 var(--serif);margin-top:12px}
+.edu p:not(.label){margin-top:10px;color:var(--muted);font-size:.96875rem;line-height:1.55}
+.edu p strong{color:var(--text);font-weight:500}
+
+/* ---------- Contact ---------- */
+.contact h2{font-size:clamp(2.5rem,6.4vw,5rem);max-width:20ch}
+.contact .mail{display:inline-block;margin-top:28px;font:400 clamp(1.25rem,2.6vw,1.875rem)/1.3 var(--serif);overflow-wrap:anywhere}
+.contact .hero-cta{margin-top:30px}
+.footer{padding-block:26px 34px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:.8125rem;color:var(--muted)}
+
+/* ---------- Scroll reveal (adapted from beUI Scroll Reveal: 16px rise, 0.6s, EASE_OUT) ---------- */
+.js [data-reveal]{opacity:0;transform:translateY(16px)}
+.js [data-reveal].is-in{opacity:1;transform:none;transition:opacity .6s var(--ease-out),transform .6s var(--ease-out);transition-delay:var(--d,0ms)}
+.js [data-reveal-text]{opacity:0}
+/* If a script fails, show everything. */
+.no-anim [data-reveal],.no-anim [data-reveal-text],.no-anim .trace li,.no-anim .trace-out,.no-anim .diagram .d-step{opacity:1!important;transform:none!important}
+.no-anim .trace li .mark svg{opacity:1!important;transform:none!important}
+
+/* ---------- Theme switch: a short cross-fade through the View Transition API (adapted from beUI Theme Toggle) ---------- */
+::view-transition-old(root),::view-transition-new(root){animation-duration:.35s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1000px){
+  .hero-grid{grid-template-columns:1fr}
+  .run{max-width:560px;width:100%;margin-inline:auto}
+  .cs-row{grid-template-columns:1fr;gap:16px}
+  .cs-row>.label{padding-top:0}
+  .two{grid-template-columns:1fr}
+  .diagram .wide{display:none}
+  .diagram .narrow{display:block;max-width:480px}
+}
+@media (max-width:960px){
+  .nav{display:none}
+  .menu-btn{display:inline-grid}
+  .brand span{display:none}
+  .work{grid-template-columns:1fr}
+  .card-wide{grid-template-columns:1fr}
+  .card-wide p{margin-top:8px}
+}
+@media (max-width:700px){
+  .built{grid-template-columns:1fr}
+  .skills div{grid-template-columns:1fr}
+  .skills dt{line-height:1.4}
+}
+@media (max-width:520px){
+  body{font-size:1rem}
+  .hero-cta .btn{flex:1 1 100%}
+  .diagram{padding:8px}
+  .panels{min-height:340px;padding-inline:16px}
+  .run-head{padding-inline:16px}
+  .tabs{margin-inline:8px}
+  .tab{font-size:.75rem}
+  .tilt{padding:22px 20px}
+  .cv-long{display:none}
+}
+@media (min-width:521px){.cv-short{display:none}}
+
+/* ---------- Reduced motion: keep fades and colour, remove travel, scale and loops ---------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js [data-reveal]{transform:none}
+  .js [data-reveal].is-in{transition:opacity .25s linear;transition-delay:0ms}
+  .btn:active,.icon-btn:active{transform:none}
+  .btn .arr,.theme-btn svg,.mark svg{transition:none}
+  .btn:hover .arr{transform:none}
+  .js .trace li.is-working .dot{animation:none;opacity:.8}
+  .js .diagram .d-step{transition:opacity .25s linear;transition-delay:0ms}
+  .mobile-nav{transform:none;transition:opacity .15s linear}
+  ::view-transition-old(root),::view-transition-new(root){animation:none}
+}
+@media print{
+  .header,.progress,.run .tabs,.skip{display:none}
+  .panel[hidden]{display:block}
+  .js [data-reveal],.js [data-reveal-text],.js .trace li,.js .trace-out,.js .diagram .d-step{opacity:1!important;transform:none!important}
+  body{background:#fff;color:#000}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="progress" aria-hidden="true"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-tick" viewBox="0 0 16 16"><path d="M3.2 8.4l3 3 6.6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top"><strong>Aryan Rana</strong><span>Senior AI Engineer</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#una">Una case study</a>
+      <a href="#work">Earlier work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn theme-btn" type="button" id="theme-btn" aria-label="Switch to light theme">
+        <svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        <svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8 8 0 0 1 9.8 4a8 8 0 1 0 10.2 10.2z"/></svg>
+      </button>
+      <a class="btn btn-sm" href="mailto:aryanrana@hotmail.co.uk" aria-label="Email Aryan"><span class="cv-long">Email me</span><span class="cv-short">Email</span></a>
+      <button class="icon-btn menu-btn" type="button" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Sections" hidden>
+      <a href="#una">Una case study</a>
+      <a href="#work">Earlier work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a href="mailto:aryanrana@hotmail.co.uk">Email me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><strong>Aryan Rana</strong><i aria-hidden="true">/</i><span>Senior AI Engineer</span><i aria-hidden="true">/</i><span>London</span></p>
+        <!-- Word-by-word rise adapted from beUI Text Reveal -->
+        <h1 id="hero-title" data-reveal-text>I take LLM products<br>from prototype<br>to <em>production.</em></h1>
+        <p class="lede" data-reveal style="--d:250ms">At ExpectAI I build <strong>Una</strong>, an AI assistant that finds savings, grants and public contracts for UK small businesses. I build its agents, its knowledge-graph retrieval and its MCP server, in Python and TypeScript.</p>
+        <p class="proof" data-reveal style="--d:380ms"><strong>I built the MCP server</strong> <span>that connects Una to ChatGPT and Claude.</span></p>
+        <div class="hero-cta" data-reveal style="--d:480ms">
+          <a class="btn btn-primary" href="#una">Read the Una case study <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn btn-cv" href="mailto:aryanrana@hotmail.co.uk">Email me</a>
+        </div>
+        <p class="hero-links" data-reveal style="--d:560ms">
+          <a class="tlink" href="mailto:aryanrana@hotmail.co.uk">aryanrana@hotmail.co.uk</a>
+          <a class="tlink" href="https://www.linkedin.com/in/aryan-rana1/" rel="noopener">LinkedIn</a>
+          <a class="tlink" href="https://github.com/rana2302" rel="noopener">GitHub</a>
+        </p>
+        <p class="trail mono" data-reveal style="--d:620ms"><b>Now</b> ExpectAI, since Sep 2026 · <b>Before</b> 3forge, AlgoSight, Imperial College London, R3</p>
+      </div>
+
+      <div class="run" data-reveal style="--d:300ms" role="group" aria-labelledby="run-title">
+        <div class="run-head">
+          <p class="run-title" id="run-title"><b>Una</b> · what I built</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Things I built for Una">
+          <span class="tab-ind" aria-hidden="true"></span>
+          <button class="tab" role="tab" id="tab-agents" aria-controls="panel-agents" aria-selected="true" type="button">Agents</button>
+          <button class="tab" role="tab" id="tab-retrieval" aria-controls="panel-retrieval" aria-selected="false" tabindex="-1" type="button">Retrieval</button>
+          <button class="tab" role="tab" id="tab-accounts" aria-controls="panel-accounts" aria-selected="false" tabindex="-1" type="button">Accounts</button>
+          <button class="tab" role="tab" id="tab-mcp" aria-controls="panel-mcp" aria-selected="false" tabindex="-1" type="button">MCP</button>
+        </div>
+        <div class="panels">
+          <div class="panel" role="tabpanel" id="panel-agents" aria-labelledby="tab-agents" tabindex="0">
+            <div class="panel-stack"><span class="chip">agentic workflows</span><span class="chip">LangGraph</span><span class="chip">Playwright</span></div>
+            <ol class="trace" role="list">
+              <li><span class="mark" aria-hidden="true"><i class="dot"></i><svg width="16" height="16"><use href="#i-tick"/></svg></span><span>Gather what is already known about the business</span></li>
+              <li><span class="mark" aria-hidden="true"><i class="dot"></i><svg width="16" height="16"><use href="#i-tick"/></svg></span><span>Draft the work, such as a grant application</span></li>
+              <li><span class="mark" aria-hidden="true"><i class="dot"></i><svg width="16" height="16"><use href="#i-tick"/></svg></span><span>Flag anything uncertain for the owner to review</span></li>
+            </ol>
+            <p class="trace-out"><span class="mono">Result</span>The owner always has the final check.</p>
+          </div>
+          <div class="panel" role="tabpanel" id="panel-retrieval" aria-labelledby="tab-retrieval" tabindex="0" hidden>
+            <div class="panel-stack"><span class="chip">supplier matching</span><span class="chip">knowledge graph</span></div>
+            <ol class="trace" role="list">
+              <li><span class="mark" aria-hidden="true"><i class="dot"></i><svg width="16" height="16"><use href="#i-tick"/></svg></span><span>Search the whole knowledge graph</span></li>
+              <li><span class="mark" aria-hidden="true"><i class="dot"></i><svg width="16" height="16"><use href="#i-tick"/></svg></span><span>Match the business to suitable suppliers</span></li>
+              <li><span class="mark" aria-hidden="true"><i class="dot"></i><svg width="16" height="16"><use href="#i-tick"/></svg></span><span>Fall back to live web search when nothing fits</span></li>
+            </ol>
+            <p class="trace-out"><span class="mono">Result</span>Retrieval over the whole graph, with web search as the fallback.</p>
+          </div>
+          <div class="panel" role="tabpanel" id="panel-accounts" aria-labelledby="tab-accounts" tabindex="0" hidden>
+            <div class="panel-stack"><span class="chip">company accounts</span><span class="chip">multimodal LLM</span></div>
+            <ol class="trace" role="list">
+              <li><span class="mark" aria-hidden="true"><i class="dot"></i><svg width="16" height="16"><use href="#i-tick"/></svg></span><span>Take a company’s published accounts</span></li>
+              <li><span class="mark" aria-hidden="true"><i class="dot"></i><svg width="16" height="16"><use href="#i-tick"/></svg></span><span>Read them in a single multimodal model call</span></li>
+              <li><span class="mark" aria-hidden="true"><i class="dot"></i><svg width="16" height="16"><use href="#i-tick"/></svg></span><span>Return a structured analysis</span></li>
+            </ol>
+            <p class="trace-out"><span class="mono">Result</span>One call in place of a chain of steps.</p>
+          </div>
+          <div class="panel" role="tabpanel" id="panel-mcp" aria-labelledby="tab-mcp" tabindex="0" hidden>
+            <div class="panel-stack"><span class="chip">MCP server</span><span class="chip">OAuth</span></div>
+            <ol class="trace" role="list">
+              <li><span class="mark" aria-hidden="true"><i class="dot"></i><svg width="16" height="16"><use href="#i-tick"/></svg></span><span>ChatGPT or Claude connects to Una</span></li>
+              <li><span class="mark" aria-hidden="true"><i class="dot"></i><svg width="16" height="16"><use href="#i-tick"/></svg></span><span>The owner signs in</span></li>
+              <li><span class="mark" aria-hidden="true"><i class="dot"></i><svg width="16" height="16"><use href="#i-tick"/></svg></span><span>The assistant can read the business’s information</span></li>
+              <li><span class="mark" aria-hidden="true"><i class="dot"></i><svg width="16" height="16"><use href="#i-tick"/></svg></span><span>Any change is previewed first, then confirmed</span></li>
+            </ol>
+            <p class="trace-out"><span class="mono">Result</span>An MCP server that connects Una to ChatGPT and Claude.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= UNA CASE STUDY ======================= -->
+  <section class="section" id="una" aria-labelledby="una-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="label"><b>01</b> — Case study · ExpectAI</p>
+        <h2 id="una-title">Una finds savings, grants and public contracts for <em>UK small businesses.</em></h2>
+        <p class="sub"><strong>Senior AI Engineer, Sep 2026 – present.</strong> I work across the whole stack: front end, backend services and data pipelines.</p>
+      </div>
+
+      <div class="cs-row cs-problem" data-reveal>
+        <h3 class="label"><b>A</b> — The problem</h3>
+        <div>
+          <p>Much of what a small business could save or win is published, but scattered across many sources.</p>
+          <p>Una turns public company data into a short list of opportunities, then helps the owner act on them.</p>
+        </div>
+      </div>
+
+      <div class="cs-row">
+        <h3 class="label" data-reveal><b>B</b> — What I built</h3>
+        <div class="built">
+          <article class="card" data-reveal>
+            <p class="n">B1</p>
+            <h4>Agentic workflows</h4>
+            <p>Agents built with LangGraph and browser automation. They gather what is known about a business and draft the work. <strong>Guesses are flagged, not hidden</strong>, so the owner stays the final check.</p>
+            <div class="tags"><span class="chip">LangGraph</span><span class="chip">Playwright</span></div>
+          </article>
+          <article class="card" data-reveal style="--d:80ms">
+            <p class="n">B2</p>
+            <h4>An MCP server for ChatGPT and Claude</h4>
+            <p>Brings a business’s Una information into both assistants, with secure sign-in. <strong>Every change is previewed and confirmed</strong> before it is saved.</p>
+            <div class="tags"><span class="chip">MCP</span><span class="chip">OAuth</span></div>
+          </article>
+          <article class="card" data-reveal>
+            <p class="n">B3</p>
+            <h4>Retrieval over a knowledge graph</h4>
+            <p>Supplier matching that searches the <strong>whole knowledge graph</strong>, so it reaches far more providers than before. Live web search is used only when the graph has no match.</p>
+            <div class="tags"><span class="chip">Neo4j</span><span class="chip">Graph retrieval</span></div>
+          </article>
+          <article class="card" data-reveal style="--d:80ms">
+            <p class="n">B4</p>
+            <h4>Multimodal extraction</h4>
+            <p>Company-accounts analysis reduced to a <strong>single multimodal model call</strong>. I also choose the models and manage their cost.</p>
+            <div class="tags"><span class="chip">Azure OpenAI</span><span class="chip">Anthropic</span></div>
+          </article>
+          <article class="card card-wide" data-reveal>
+            <div><p class="n">B5</p><h4>Release quality</h4></div>
+            <p>I own release quality: end-to-end tests of real user journeys, <strong>batch reviews of real businesses</strong> for accuracy, and production log triage.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="cs-row cs-wide">
+        <h3 class="label" data-reveal><b>C</b> — Architecture</h3>
+        <figure class="diagram" data-diagram data-reveal>
+          <!-- Wide layout -->
+          <svg class="wide" viewBox="0 0 1080 572" role="img" aria-labelledby="dw-title" aria-describedby="dw-desc">
+            <title id="dw-title">Una architecture at a high level</title>
+            <desc id="dw-desc">A high-level view. Public company data flows through data pipelines into a knowledge graph. Backend services hold three parts: agents, multimodal extraction and graph retrieval. The agents use external websites through browser automation. Agents and extraction call LLM providers. The services feed a web app and an MCP server, which ChatGPT and Claude connect to. Release quality covers all of it.</desc>
+            <defs><marker id="arr-w" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="d-arrow" d="M0 0L8 4L0 8z"/></marker></defs>
+
+            <g class="d-step" style="--i:0">
+              <text class="d-l" x="20" y="28">PUBLIC DATA</text>
+              <rect class="d-box" x="20" y="44" width="522" height="52" rx="8"/><text class="d-t" x="281" y="75" text-anchor="middle">Public company data</text>
+            </g>
+            <g class="d-step" style="--i:1">
+              <path class="d-line" d="M542 70H604" marker-end="url(#arr-w)"/>
+              <text class="d-l" x="610" y="28">PIPELINES</text>
+              <rect class="d-box" x="610" y="44" width="190" height="52" rx="8"/><text class="d-t" x="705" y="75" text-anchor="middle">Data pipelines</text>
+            </g>
+            <g class="d-step" style="--i:2">
+              <path class="d-line" d="M800 70H862" marker-end="url(#arr-w)"/>
+              <text class="d-l" x="868" y="28">KNOWLEDGE GRAPH</text>
+              <rect class="d-box" x="868" y="44" width="192" height="52" rx="8"/><text class="d-t" x="964" y="75" text-anchor="middle">Knowledge graph</text>
+            </g>
+            <g class="d-step" style="--i:3">
+              <rect class="d-group" x="20" y="150" width="1040" height="190" rx="12"/>
+              <text class="d-l" x="44" y="178">BACKEND SERVICES</text>
+              <path class="d-line" d="M705 96V144" marker-end="url(#arr-w)"/>
+              <path class="d-line" d="M964 96V188" marker-end="url(#arr-w)"/>
+              <rect class="d-mine" x="44" y="194" width="312" height="122" rx="10"/>
+              <text class="d-a" x="64" y="220">B1</text><text class="d-tb" x="64" y="244">Agents</text>
+              <text class="d-s" x="64" y="268">browser automation</text><text class="d-s" x="64" y="288">drafts work for owner review</text>
+              <rect class="d-mine" x="384" y="194" width="312" height="122" rx="10"/>
+              <text class="d-a" x="404" y="220">B4</text><text class="d-tb" x="404" y="244">Multimodal extraction</text>
+              <text class="d-s" x="404" y="268">reads company accounts</text><text class="d-s" x="404" y="288">one model call</text>
+              <rect class="d-mine" x="724" y="194" width="312" height="122" rx="10"/>
+              <text class="d-a" x="744" y="220">B3</text><text class="d-tb" x="744" y="244">Graph retrieval</text>
+              <text class="d-s" x="744" y="268">supplier matching</text><text class="d-s" x="744" y="288">web search fallback</text>
+            </g>
+            <g class="d-step" style="--i:4">
+              <path class="d-line" d="M120 316V386" marker-end="url(#arr-w)"/>
+              <path class="d-line" d="M310 316V386" marker-end="url(#arr-w)"/>
+              <path class="d-line" d="M500 316V386" marker-end="url(#arr-w)"/>
+              <path class="d-line" d="M710 340V364H689V386" marker-end="url(#arr-w)"/>
+              <path class="d-line" d="M710 364H931V386" marker-end="url(#arr-w)"/>
+              <rect class="d-box" x="44" y="392" width="200" height="56" rx="8"/><text class="d-t" x="144" y="416" text-anchor="middle">External websites</text><text class="d-s" x="144" y="435" text-anchor="middle">via browser automation</text>
+              <rect class="d-box" x="272" y="392" width="270" height="56" rx="8"/><text class="d-t" x="407" y="416" text-anchor="middle">LLM providers</text><text class="d-s" x="407" y="435" text-anchor="middle">I choose models and manage cost</text>
+              <rect class="d-box" x="584" y="392" width="210" height="56" rx="8"/><text class="d-t" x="689" y="416" text-anchor="middle">Web app</text><text class="d-s" x="689" y="435" text-anchor="middle">what owners use</text>
+              <rect class="d-mine" x="826" y="392" width="210" height="56" rx="8"/><text class="d-t" x="931" y="416" text-anchor="middle">MCP server <tspan class="d-a">B2</tspan></text><text class="d-s" x="931" y="435" text-anchor="middle">sign-in · confirm edits</text>
+            </g>
+            <g class="d-step" style="--i:5">
+              <path class="d-line" d="M931 448V494" marker-end="url(#arr-w)"/>
+              <rect class="d-box" x="826" y="500" width="210" height="52" rx="8"/><text class="d-t" x="931" y="531" text-anchor="middle">ChatGPT · Claude</text>
+              <rect class="d-box" x="44" y="500" width="750" height="52" rx="8"/>
+              <text class="d-a" x="64" y="531">B5</text><text class="d-t" x="92" y="531">Release quality</text>
+              <text class="d-s" x="214" y="531">end-to-end tests · batch reviews · production log triage</text>
+            </g>
+          </svg>
+
+          <!-- Narrow layout for phones -->
+          <svg class="narrow" viewBox="0 0 360 1052" role="img" aria-labelledby="dn-title" aria-describedby="dn-desc">
+            <title id="dn-title">Una architecture at a high level</title>
+            <desc id="dn-desc">A high-level view. Public company data flows through data pipelines into a knowledge graph. Backend services hold graph retrieval, multimodal extraction and agents. The services feed a web app and an MCP server, which ChatGPT and Claude connect to. LLM providers, external websites and release quality sit alongside.</desc>
+            <defs><marker id="arr-n" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="d-arrow" d="M0 0L8 4L0 8z"/></marker></defs>
+            <g class="d-step" style="--i:0">
+              <text class="d-l" x="12" y="16">PUBLIC DATA</text>
+              <rect class="d-box" x="12" y="26" width="336" height="64" rx="8"/><text class="d-t" x="180" y="63" text-anchor="middle">Public company data</text>
+            </g>
+            <g class="d-step" style="--i:1">
+              <path class="d-line" d="M180 90V110" marker-end="url(#arr-n)"/>
+              <rect class="d-box" x="12" y="114" width="336" height="46" rx="8"/><text class="d-t" x="180" y="142" text-anchor="middle">Data pipelines</text>
+            </g>
+            <g class="d-step" style="--i:2">
+              <path class="d-line" d="M180 160V180" marker-end="url(#arr-n)"/>
+              <rect class="d-box" x="12" y="184" width="336" height="58" rx="8"/><text class="d-t" x="180" y="218" text-anchor="middle">Knowledge graph</text>
+            </g>
+            <g class="d-step" style="--i:3">
+              <path class="d-line" d="M180 242V262" marker-end="url(#arr-n)"/>
+              <rect class="d-group" x="12" y="266" width="336" height="374" rx="12"/>
+              <text class="d-l" x="26" y="290">BACKEND SERVICES</text>
+              <rect class="d-mine" x="26" y="302" width="308" height="100" rx="10"/>
+              <text class="d-a" x="42" y="326">B3</text><text class="d-tb" x="42" y="348">Graph retrieval</text><text class="d-s" x="42" y="369">supplier matching</text><text class="d-s" x="42" y="387">web search fallback</text>
+              <rect class="d-mine" x="26" y="414" width="308" height="100" rx="10"/>
+              <text class="d-a" x="42" y="438">B4</text><text class="d-tb" x="42" y="460">Multimodal extraction</text><text class="d-s" x="42" y="481">reads company accounts</text><text class="d-s" x="42" y="499">one model call</text>
+              <rect class="d-mine" x="26" y="526" width="308" height="100" rx="10"/>
+              <text class="d-a" x="42" y="550">B1</text><text class="d-tb" x="42" y="572">Agents</text><text class="d-s" x="42" y="593">browser automation</text><text class="d-s" x="42" y="611">drafts work for owner review</text>
+            </g>
+            <g class="d-step" style="--i:4">
+              <path class="d-line" d="M92 640V660" marker-end="url(#arr-n)"/>
+              <path class="d-line" d="M268 640V660" marker-end="url(#arr-n)"/>
+              <rect class="d-box" x="12" y="664" width="160" height="62" rx="8"/><text class="d-t" x="92" y="690" text-anchor="middle">Web app</text><text class="d-s" x="92" y="710" text-anchor="middle">what owners use</text>
+              <rect class="d-mine" x="188" y="664" width="160" height="62" rx="8"/><text class="d-t" x="268" y="690" text-anchor="middle">MCP server <tspan class="d-a">B2</tspan></text><text class="d-s" x="268" y="710" text-anchor="middle">sign-in · confirm</text>
+              <path class="d-line" d="M268 726V746" marker-end="url(#arr-n)"/>
+              <rect class="d-box" x="188" y="750" width="160" height="46" rx="8"/><text class="d-t" x="268" y="778" text-anchor="middle">ChatGPT · Claude</text>
+            </g>
+            <g class="d-step" style="--i:5">
+              <text class="d-l" x="12" y="832">ALONGSIDE</text>
+              <rect class="d-box" x="12" y="842" width="336" height="58" rx="8"/><text class="d-t" x="180" y="867" text-anchor="middle">LLM providers</text><text class="d-s" x="180" y="886" text-anchor="middle">I choose models and manage cost</text>
+              <rect class="d-box" x="12" y="910" width="336" height="58" rx="8"/><text class="d-t" x="180" y="935" text-anchor="middle">External websites</text><text class="d-s" x="180" y="954" text-anchor="middle">via browser automation</text>
+              <rect class="d-box" x="12" y="978" width="336" height="66" rx="8"/><text class="d-t" x="180" y="1003" text-anchor="middle">Release quality <tspan class="d-a">B5</tspan></text><text class="d-s" x="180" y="1021" text-anchor="middle">end-to-end tests · batch reviews</text><text class="d-s" x="180" y="1036" text-anchor="middle">production log triage</text>
+            </g>
+          </svg>
+          <figcaption><span class="key" aria-hidden="true"></span>Outlined boxes are the parts described under “What I built”.</figcaption>
+        </figure>
+      </div>
+
+      <div class="cs-row">
+        <h3 class="label" data-reveal><b>D</b> — Decisions</h3>
+        <div class="built">
+          <article class="card" data-reveal><h4>The whole graph over a shortlist</h4><p>Retrieval searches the whole knowledge graph, so a good supplier is never missed because it was left off a list.</p></article>
+          <article class="card" data-reveal style="--d:80ms"><h4>One call over a chain</h4><p>Accounts are read in a single multimodal call. Fewer steps means fewer places to fail.</p></article>
+          <article class="card" data-reveal><h4>Preview before save</h4><p>An assistant can propose a change to a business’s record. The owner confirms it.</p></article>
+          <article class="card" data-reveal style="--d:80ms"><h4>Say when it is a guess</h4><p>When an agent is unsure, it says so, and the owner makes the call.</p></article>
+        </div>
+      </div>
+
+      <div class="cs-row">
+        <h3 class="label" data-reveal><b>E</b> — What I’d do next</h3>
+        <ol class="next" role="list" data-reveal>
+          <li><div><strong>Automated evaluations.</strong><span>Run the accuracy checks as an evaluation suite on every release.</span></div></li>
+          <li><div><strong>Measure retrieval quality.</strong><span>Score graph matches against a labelled set, as well as counting how many providers are reached.</span></div></li>
+          <li><div><strong>Trace agent runs.</strong><span>Record cost, latency and failures for each model call.</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= EARLIER WORK ======================= -->
+  <section class="section" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="label"><b>02</b> — Earlier work</p>
+        <h2 id="work-title">Real-time data, fintech and a startup of my own, <em>before Una.</em></h2>
+        <p class="sub">This is where my testing and production-debugging habits come from.</p>
+      </div>
+      <div class="work">
+        <article data-reveal>
+          <div class="tilt">
+            <p class="work-meta"><span>Real-time data and analytics platform</span><span>Apr 2025 – 2026</span></p>
+            <h3>3forge</h3>
+            <p class="role">Forward-Deployed Engineer</p>
+            <p class="impact">Built a Java and JUnit regression framework that generates test data, runs SQL through JDBC and validates the results, then automated release validation with Jenkins, Docker and Linux.</p>
+            <p class="also">Diagnosed client production issues across SQL execution, APIs, JDBC, SSL and distributed-system behaviour, on a platform used by financial institutions.</p>
+            <div class="tags"><span class="chip">Java</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Jenkins</span><span class="chip">Docker</span></div>
+          </div>
+        </article>
+        <article data-reveal style="--d:80ms">
+          <div class="tilt">
+            <p class="work-meta"><span>Financial intelligence startup</span><span>Jun 2023 – Apr 2025</span></p>
+            <h3>AlgoSight</h3>
+            <p class="role">Co-founder &amp; Product Engineer</p>
+            <p class="impact">Designed LLM pipelines that classify geopolitical and market events and turn unstructured news into structured sentiment signals for countries, sectors, commodities and equities.</p>
+            <p class="also">Began as a 2nd-place project at IC Hack 24. I took it from hackathon prototype to customer demos and market validation.</p>
+            <div class="tags"><span class="chip">LLM pipelines</span><span class="chip">React</span><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">Firestore</span></div>
+          </div>
+        </article>
+        <article data-reveal>
+          <div class="tilt">
+            <p class="work-meta"><span>Maurice Hancock Smart Energy Lab</span><span>Sep 2023 – Oct 2024</span></p>
+            <h3>Imperial College London</h3>
+            <p class="role">Full-Stack Software Engineer (Contract)</p>
+            <p class="impact">Replaced the lab’s proprietary controls with a modular, distributed Raspberry Pi platform: Python and Django APIs, React dashboards, GPIO control and networked devices for remote operation.</p>
+            <p class="also"><a class="tlink" href="https://github.com/rana2302/The-Computer-Cluster-System-of-The-Maurice-Hancock-Smart-Energy-Lab" rel="noopener">View the public repository on GitHub</a></p>
+            <div class="tags"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">React</span><span class="chip">Raspberry Pi</span></div>
+          </div>
+        </article>
+        <article data-reveal style="--d:80ms">
+          <div class="tilt">
+            <p class="work-meta"><span>Corda digital-currency proof of concept</span><span>Jun – Sep 2024</span></p>
+            <h3>R3</h3>
+            <p class="role">Software Engineer Intern</p>
+            <p class="impact">Led a Corda digital-currency proof of concept across Kotlin, TypeScript, Python and React Native, and presented it to executives.</p>
+            <p class="also">Automated transaction-flow validation in Kotlin.</p>
+            <div class="tags"><span class="chip">Corda</span><span class="chip">Kotlin</span><span class="chip">TypeScript</span><span class="chip">React Native</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= SKILLS AND EDUCATION ======================= -->
+  <section class="section" id="skills" aria-labelledby="skills-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="label"><b>03</b> — Skills and education</p>
+        <h2 id="skills-title">What I work <em>with.</em></h2>
+      </div>
+      <div class="two">
+        <dl class="skills" data-reveal>
+          <div><dt>AI &amp; LLMs</dt><dd>Agents and tool use, LangGraph, LangChain, LiteLLM, MCP, retrieval (vector and Neo4j graph), structured outputs (Pydantic), document and multimodal extraction, evaluation, Azure OpenAI, Anthropic API</dd></div>
+          <div><dt>Languages</dt><dd>Python, TypeScript, Java, SQL, Kotlin, JavaScript, C++</dd></div>
+          <div><dt>Backend &amp; data</dt><dd>FastAPI, Flask, Django, Prefect, PostgreSQL, Neo4j, Firestore, REST, JDBC</dd></div>
+          <div><dt>Frontend</dt><dd>React, React Native</dd></div>
+          <div><dt>Infra &amp; quality</dt><dd>Azure, AWS, Docker, CI/CD (Azure Pipelines, Jenkins), Linux, Sentry, Playwright, pytest, Vitest, JUnit</dd></div>
+        </dl>
+        <div class="edu" data-reveal style="--d:80ms">
+          <p class="label">Education · 2020 – 2024</p>
+          <h3>Imperial College London</h3>
+          <p><strong>MEng Electronic and Information Engineering, 2:1.</strong></p>
+          <p>Master’s project: computer clusters in an advanced energy management system.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CONTACT ======================= -->
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div data-reveal>
+        <p class="label"><b>04</b> — Contact</p>
+        <h2 id="contact-title">Hiring for an AI engineering role? <em>Let’s talk.</em></h2>
+        <a class="mail tlink" href="mailto:aryanrana@hotmail.co.uk">aryanrana@hotmail.co.uk</a>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="mailto:aryanrana@hotmail.co.uk">Email me <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn" href="https://www.linkedin.com/in/aryan-rana1/" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/rana2302" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <p>© <span id="year">2026</span> Aryan Rana · London, UK</p>
+  <p>Senior AI Engineer</p>
+</footer>
+
+<script>
+/*
+  Motion on this page is a plain-JavaScript port of patterns from beUI (https://beui.dev),
+  which is MIT licensed: Copyright (c) 2026 Saurabh Chauhan. Permission is granted, free of
+  charge, to use, copy, modify, merge, publish and distribute the software, provided this
+  copyright and permission notice is kept. The software is provided "as is", without warranty.
+  Each adapted component is credited beside its code below.
+  Everything animates transform or opacity only, and has a reduced-motion path.
+*/
+(function () {
+  'use strict';
+  var root = document.documentElement;
+  try {
+    var reduceMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var reduced = function () { return reduceMQ.matches; };
+    var canAnimate = 'animate' in Element.prototype;
+    var EASE_OUT = 'cubic-bezier(0.16, 1, 0.3, 1)';          // beUI EASE_OUT
+    var SPRING_LAYOUT = { stiffness: 360, damping: 32, mass: 0.6 }; // beUI SPRING_LAYOUT
+    var SPRING_MOUSE = { stiffness: 200, damping: 15, mass: 0.3 };  // beUI SPRING_MOUSE
+    var SPRING_TEXT = { stiffness: 140, damping: 26, mass: 1.2 };   // beUI Text Reveal default
+
+    /* Samples a spring from 1 (start) to 0 (rest) so it can be handed to the Web Animations API,
+       which then runs it off the main thread. */
+    function springSamples(cfg) {
+      var x = 1, v = 0, t = 0, dt = 1 / 120, out = [1], i = 0;
+      while (t < 3) {
+        var a = (-cfg.stiffness * x - cfg.damping * v) / cfg.mass;
+        v += a * dt; x += v * dt; t += dt; i++;
+        if (i % 2 === 0) out.push(x);
+        if (Math.abs(x) < 0.001 && Math.abs(v) < 0.01) break;
+      }
+      out.push(0);
+      return { values: out, duration: t * 1000 };
+    }
+    var springText = springSamples(SPRING_TEXT);
+    var springLayout = springSamples(SPRING_LAYOUT);
+
+    function onceInView(el, amount, cb) {
+      if (!('IntersectionObserver' in window)) { cb(); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { io.disconnect(); cb(); } });
+      }, { threshold: amount });
+      io.observe(el);
+    }
+
+    /* ---- Text Reveal (adapted from beUI Text Reveal, https://beui.dev/components/motion/text-animation/reveal).
+            Words rise 40% on the same spring with a 0.07s stagger (beUI default 0.09s). The blur is left out so only
+            transform and opacity animate. ---- */
+    function revealText(el) {
+      var words = [];
+      (function walk(node) {
+        Array.prototype.slice.call(node.childNodes).forEach(function (n) {
+          if (n.nodeType === 3) {
+            var frag = document.createDocumentFragment();
+            (n.textContent.match(/\S+\s*|\s+/g) || []).forEach(function (chunk) {
+              if (!chunk.trim()) { frag.appendChild(document.createTextNode(chunk)); return; }
+              var s = document.createElement('span');
+              s.className = 'w'; s.textContent = chunk;
+              frag.appendChild(s); words.push(s);
+            });
+            n.parentNode.replaceChild(frag, n);
+          } else if (n.nodeType === 1) { walk(n); }
+        });
+      })(el);
+      el.style.opacity = '1';
+      if (!canAnimate) return;
+      words.forEach(function (w, i) {
+        var d = i * 70;
+        if (reduced()) {
+          w.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 250, delay: d * 0.3, easing: EASE_OUT, fill: 'backwards' });
+          return;
+        }
+        w.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 700, delay: d, easing: EASE_OUT, fill: 'backwards' });
+        w.animate(springText.values.map(function (v) { return { transform: 'translateY(' + (v * 40).toFixed(3) + '%)' }; }),
+          { duration: springText.duration, delay: d, easing: 'linear', fill: 'backwards' });
+      });
+    }
+    var h1 = document.querySelector('[data-reveal-text]');
+    if (h1) revealText(h1);
+
+    /* ---- Scroll Reveal (adapted from beUI Scroll Reveal, https://beui.dev/components/motion/scroll-animation/scroll-reveal).
+            The styles live in the CSS; this only marks elements once they enter view. ---- */
+    var revealEls = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+    if ('IntersectionObserver' in window) {
+      var rio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('is-in'); rio.unobserve(e.target); }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+      revealEls.forEach(function (el) { rio.observe(el); });
+    } else { revealEls.forEach(function (el) { el.classList.add('is-in'); }); }
+
+    /* ---- Scroll Progress (adapted from beUI Scroll Progress, https://beui.dev/components/motion/scroll-animation/scroll-progress).
+            A scaleX bar tied directly to scroll position, with no spring, so it never lags. ---- */
+    (function () {
+      var bar = document.querySelector('.progress');
+      if (!bar) return;
+      var max = 0, queued = false;
+      function measure() { max = document.documentElement.scrollHeight - window.innerHeight; draw(); }
+      function draw() {
+        queued = false;
+        var p = max > 0 ? Math.max(0, Math.min(1, window.scrollY / max)) : 0;
+        bar.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+      }
+      window.addEventListener('scroll', function () { if (!queued) { queued = true; requestAnimationFrame(draw); } }, { passive: true });
+      window.addEventListener('resize', measure, { passive: true });
+      window.addEventListener('load', measure);
+      if ('ResizeObserver' in window) new ResizeObserver(measure).observe(document.body);
+      measure();
+    })();
+
+    /* ---- Hero run panel.
+            Tabs: sliding indicator adapted from beUI Tabs (https://beui.dev/components/motion/tabs), on SPRING_LAYOUT.
+            Rows: enter pattern adapted from beUI Agent Activity (https://beui.dev/components/agents/agent-activity):
+            each row fades in over 0.18s and rises 6px on SPRING_LAYOUT, shows a working dot, then settles to a tick.
+            Each tab plays its rows once when it is opened and never loops. ---- */
+    (function () {
+      var tablist = document.querySelector('.tabs');
+      if (!tablist) return;
+      var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
+      var ind = tablist.querySelector('.tab-ind');
+      var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute('aria-controls')); });
+      var current = 0, runToken = 0, indAnim = null;
+
+      function playTrace(panel, fast) {
+        var token = ++runToken;
+        var rows = Array.prototype.slice.call(panel.querySelectorAll('.trace li'));
+        var out = panel.querySelector('.trace-out');
+        rows.forEach(function (r) { r.classList.remove('is-shown', 'is-working', 'is-done'); });
+        if (out) out.classList.remove('is-shown');
+        if (reduced() || !canAnimate) {
+          rows.forEach(function (r) { r.classList.add('is-shown', 'is-done'); });
+          if (out) out.classList.add('is-shown');
+          return;
+        }
+        var step = fast ? 300 : 340;
+        rows.forEach(function (r, i) {
+          setTimeout(function () {
+            if (token !== runToken) return;
+            if (i > 0) { rows[i - 1].classList.remove('is-working'); rows[i - 1].classList.add('is-done'); }
+            r.classList.add('is-shown', 'is-working');
+            r.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 180, easing: EASE_OUT });
+            r.animate(springLayout.values.map(function (v) { return { transform: 'translateY(' + (v * 6).toFixed(2) + 'px)' }; }),
+              { duration: springLayout.duration, easing: 'linear' });
+          }, i * step);
+        });
+        setTimeout(function () {
+          if (token !== runToken) return;
+          var lastRow = rows[rows.length - 1];
+          if (lastRow) { lastRow.classList.remove('is-working'); lastRow.classList.add('is-done'); }
+          if (out) { out.classList.add('is-shown'); out.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, easing: EASE_OUT }); }
+        }, rows.length * step);
+      }
+
+      function moveIndicator(to) {
+        var w = ind.getBoundingClientRect().width;
+        var fromX = 0;
+        var m = getComputedStyle(ind).transform;
+        if (m && m !== 'none') { var parts = m.match(/matrix\(([^)]+)\)/); if (parts) fromX = parseFloat(parts[1].split(',')[4]) || 0; }
+        var toX = to * w;
+        if (indAnim) indAnim.cancel();
+        ind.style.transform = 'translateX(' + (to * 100) + '%)';
+        if (reduced() || !canAnimate) return;
+        indAnim = ind.animate(springLayout.values.map(function (v) {
+          return { transform: 'translateX(' + (toX + (fromX - toX) * v).toFixed(2) + 'px)' };
+        }), { duration: springLayout.duration, easing: 'linear' });
+      }
+
+      function select(i, focus) {
+        if (i === current) { if (focus) tabs[i].focus(); return; }
+        tabs.forEach(function (t, n) {
+          var on = n === i;
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+          t.tabIndex = on ? 0 : -1;
+          panels[n].hidden = !on;
+        });
+        current = i;
+        moveIndicator(i);
+        playTrace(panels[i], true);
+        if (focus) tabs[i].focus();
+      }
+
+      tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () { select(i, false); });
+        t.addEventListener('keydown', function (e) {
+          var n = null;
+          if (e.key === 'ArrowRight') n = (i + 1) % tabs.length;
+          else if (e.key === 'ArrowLeft') n = (i - 1 + tabs.length) % tabs.length;
+          else if (e.key === 'Home') n = 0;
+          else if (e.key === 'End') n = tabs.length - 1;
+          if (n !== null) { e.preventDefault(); select(n, true); }
+        });
+      });
+
+      /* First play waits for the headline to settle. It is skipped if the reader has already picked a tab. */
+      onceInView(tablist, 0.4, function () { setTimeout(function () { if (current === 0 && runToken === 0) playTrace(panels[0], false); }, reduced() ? 0 : 500); });
+    })();
+
+    /* ---- Architecture diagram: the layers fade in from source to surface when it scrolls into view. ---- */
+    Array.prototype.slice.call(document.querySelectorAll('[data-diagram]')).forEach(function (fig) {
+      onceInView(fig, 0.3, function () { fig.classList.add('is-in'); });
+    });
+
+    /* ---- Tilt Card (adapted from beUI Tilt Card, https://beui.dev/components/motion/tilt-card).
+            Pointer-tracked tilt on SPRING_MOUSE. The glare is left out. Kept to 5 degrees edge to edge,
+            and off for touch and reduced motion. ---- */
+    (function () {
+      var hoverable = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+      if (!hoverable) return;
+      var MAX = 5;
+      Array.prototype.slice.call(document.querySelectorAll('.tilt')).forEach(function (card) {
+        var tx = 0, ty = 0, rx = 0, ry = 0, vx = 0, vy = 0, raf = 0, last = 0;
+        function tick(now) {
+          var dt = Math.min(0.032, (now - last) / 1000) || 0.016; last = now;
+          var ax = (-SPRING_MOUSE.stiffness * (rx - tx) - SPRING_MOUSE.damping * vx) / SPRING_MOUSE.mass;
+          var ay = (-SPRING_MOUSE.stiffness * (ry - ty) - SPRING_MOUSE.damping * vy) / SPRING_MOUSE.mass;
+          vx += ax * dt; rx += vx * dt; vy += ay * dt; ry += vy * dt;
+          var still = Math.abs(rx - tx) < 0.005 && Math.abs(ry - ty) < 0.005 && Math.abs(vx) < 0.01 && Math.abs(vy) < 0.01;
+          if (still && tx === 0 && ty === 0) { card.style.transform = ''; card.style.willChange = ''; raf = 0; return; }
+          card.style.transform = 'perspective(1000px) rotateX(' + rx.toFixed(3) + 'deg) rotateY(' + ry.toFixed(3) + 'deg)';
+          raf = still ? 0 : requestAnimationFrame(tick);
+        }
+        function kick() { if (!raf) { last = performance.now(); raf = requestAnimationFrame(tick); } }
+        card.addEventListener('pointermove', function (e) {
+          if (reduced() || e.pointerType === 'touch') return;
+          var r = card.getBoundingClientRect();
+          var px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+          ty = (px - 0.5) * MAX; tx = (0.5 - py) * MAX;
+          card.style.willChange = 'transform';
+          card.classList.add('is-live');
+          kick();
+        });
+        card.addEventListener('pointerleave', function () { tx = 0; ty = 0; card.classList.remove('is-live'); kick(); });
+      });
+    })();
+
+    /* ---- Theme Toggle (adapted from beUI Theme Toggle, https://beui.dev/components/motion/theme-toggle).
+            Repaints through the View Transition API. beUI's clip-path reveal is swapped for a plain
+            cross-fade so only opacity animates. ---- */
+    (function () {
+      var btn = document.getElementById('theme-btn');
+      var meta = document.querySelector('meta[name="theme-color"]');
+      function sync() {
+        var t = root.getAttribute('data-theme');
+        btn.setAttribute('aria-label', t === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+        if (meta) meta.setAttribute('content', t === 'dark' ? '#0b0c0b' : '#f5f3ec');
+      }
+      function apply(next) {
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('ar-theme', next); } catch (e) {}
+        sync();
+      }
+      btn.addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        if (reduced() || !document.startViewTransition) { apply(next); return; }
+        document.startViewTransition(function () { apply(next); });
+      });
+      var mq = window.matchMedia('(prefers-color-scheme: light)');
+      if (mq.addEventListener) mq.addEventListener('change', function (e) {
+        var saved = null; try { saved = localStorage.getItem('ar-theme'); } catch (err) {}
+        if (!saved) { root.setAttribute('data-theme', e.matches ? 'light' : 'dark'); sync(); }
+      });
+      sync();
+    })();
+
+    /* ---- Mobile menu ---- */
+    (function () {
+      var btn = document.getElementById('menu-btn'), nav = document.getElementById('mobile-nav');
+      if (!btn || !nav) return;
+      function close(returnFocus) {
+        if (nav.hidden) return;
+        nav.classList.remove('is-open'); nav.hidden = true;
+        btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-label', 'Open menu');
+        if (returnFocus) btn.focus();
+      }
+      function open() {
+        nav.hidden = false;
+        btn.setAttribute('aria-expanded', 'true'); btn.setAttribute('aria-label', 'Close menu');
+        requestAnimationFrame(function () { nav.classList.add('is-open'); });
+      }
+      btn.addEventListener('click', function () { if (nav.hidden) open(); else close(false); });
+      nav.addEventListener('click', function (e) { if (e.target.closest('a')) close(false); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(true); });
+      document.addEventListener('click', function (e) { if (!nav.hidden && !nav.contains(e.target) && !btn.contains(e.target)) close(false); });
+      window.matchMedia('(min-width: 961px)').addEventListener('change', function (e) { if (e.matches) close(false); });
+    })();
+
+    window.__arReady = true;
+    var y = document.getElementById('year');
+    if (y) y.textContent = String(new Date().getFullYear());
+  } catch (err) {
+    root.classList.add('no-anim');
+    if (window.console) console.error(err);
+  }
+})();
+</script>
+</body>
+</html>
